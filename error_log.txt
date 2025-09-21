@@ -1,0 +1,318 @@
+[09-Aug-2025 20:51:42 UTC] Session data: Array
+(
+    [user_id] => 1
+    [username] => kasir1
+    [nama] => Ahmad Kasir
+    [role] => kasir
+    [logged_in] => 1
+)
+
+[09-Aug-2025 20:51:42 UTC] Room ID: 2
+[09-Aug-2025 20:51:42 UTC] Room data: Array
+(
+    [id_kamar] => 2
+    [type_kamar] => Standard
+    [no_kamar] => 102
+    [harga] => 250000
+    [status] => kosong
+    [gambar] => kamar2.jpg
+    [fasilitas] => AC, TV, WiFi, Kamar Mandi Dalam
+    [created_at] => 2025-07-24 13:46:19
+)
+
+[09-Aug-2025 20:52:05 UTC] Session data: Array
+(
+    [user_id] => 1
+    [username] => kasir1
+    [nama] => Ahmad Kasir
+    [role] => kasir
+    [logged_in] => 1
+)
+
+[09-Aug-2025 20:52:05 UTC] Room ID: 2
+[09-Aug-2025 20:52:05 UTC] Room data: Array
+(
+    [id_kamar] => 2
+    [type_kamar] => Standard
+    [no_kamar] => 102
+    [harga] => 250000
+    [status] => kosong
+    [gambar] => kamar2.jpg
+    [fasilitas] => AC, TV, WiFi, Kamar Mandi Dalam
+    [created_at] => 2025-07-24 13:46:19
+)
+
+[09-Aug-2025 20:52:05 UTC] Form submitted. POST data: Array
+(
+    [nama] => uhhhuh
+    [no_hp] => 
+    [email] => 
+    [alamat] => 
+    [check_in] => 2025-08-09
+    [check_out] => 2025-08-10
+    [jenis_kelamin] => Laki-laki
+)
+
+[09-Aug-2025 20:52:05 UTC] Customer insert query: INSERT INTO customer (nama, jenis_kelamin, no_hp, alamat, email, tgl_checkin, tgl_checkout) VALUES ('uhhhuh', 'Laki-laki', '', '', '', '2025-08-09', '2025-08-10')
+[09-Aug-2025 20:52:05 UTC] Customer inserted with ID: 17
+[09-Aug-2025 20:52:05 UTC] Transaction insert query: INSERT INTO transaksi (id_customer, id_kamar, id_kasir, bayar, tgl_bayar, status_transaksi) VALUES ('17', '2', '1', 0, '2025-08-09', 'checkin')
+[09-Aug-2025 20:52:05 UTC] Transaction inserted with ID: 17
+[09-Aug-2025 20:52:05 UTC] Room update query: UPDATE kamar SET status = 'terisi' WHERE id_kamar = '2'
+[09-Aug-2025 20:52:05 UTC] Transaction committed successfully
+[09-Aug-2025 20:52:05 UTC] Redirecting to: konfirmasi_pesanan.php?id_transaksi=17
+[09-Aug-2025 20:52:05 UTC] Halaman Konfirmasi - Data Sesi: Array
+(
+    [user_id] => 1
+    [username] => kasir1
+    [nama] => Ahmad Kasir
+    [role] => kasir
+    [logged_in] => 1
+)
+
+[09-Aug-2025 20:52:05 UTC] Halaman Konfirmasi - Data GET: Array
+(
+    [id_transaksi] => 17
+)
+
+[09-Aug-2025 20:52:05 UTC] Halaman Konfirmasi - Menggunakan ID transaksi yang diberikan: 17
+[09-Aug-2025 20:52:05 UTC] Halaman Konfirmasi - Kueri transaksi: SELECT t.*, c.nama, c.no_hp, c.alamat, c.tgl_checkin, c.tgl_checkout, 
+          k.no_kamar, k.type_kamar, k.harga, k.gambar, k.fasilitas, c.email FROM transaksi t
+          JOIN customer c ON t.id_customer = c.id_customer
+          JOIN kamar k ON t.id_kamar = k.id_kamar
+          WHERE t.id_transaksi = 17
+[09-Aug-2025 20:52:05 UTC] Halaman Konfirmasi - Data transaksi: Array
+(
+    [id_transaksi] => 17
+    [id_customer] => 17
+    [id_kamar] => 2
+    [id_kasir] => 1
+    [bayar] => 0
+    [tgl_bayar] => 2025-08-09
+    [struk] => 
+    [status_transaksi] => checkin
+    [created_at] => 2025-08-10 03:52:05
+    [nama] => uhhhuh
+    [no_hp] => 
+    [alamat] => 
+    [tgl_checkin] => 2025-08-09
+    [tgl_checkout] => 2025-08-10
+    [no_kamar] => 102
+    [type_kamar] => Standard
+    [harga] => 250000
+    [gambar] => kamar2.jpg
+    [fasilitas] => AC, TV, WiFi, Kamar Mandi Dalam
+    [email] => 
+)
+
+[09-Aug-2025 20:52:51 UTC] Session data: Array
+(
+    [user_id] => 1
+    [username] => kasir1
+    [nama] => Ahmad Kasir
+    [role] => kasir
+    [logged_in] => 1
+)
+
+[09-Aug-2025 20:52:51 UTC] Room ID: 2
+[09-Aug-2025 20:52:51 UTC] Room data: Array
+(
+    [id_kamar] => 2
+    [type_kamar] => Standard
+    [no_kamar] => 102
+    [harga] => 250000
+    [status] => kosong
+    [gambar] => kamar2.jpg
+    [fasilitas] => AC, TV, WiFi, Kamar Mandi Dalam
+    [created_at] => 2025-07-24 13:46:19
+)
+
+[09-Aug-2025 20:53:20 UTC] Session data: Array
+(
+    [user_id] => 1
+    [username] => kasir1
+    [nama] => Ahmad Kasir
+    [role] => kasir
+    [logged_in] => 1
+)
+
+[09-Aug-2025 20:53:20 UTC] Room ID: 2
+[09-Aug-2025 20:53:20 UTC] Room data: Array
+(
+    [id_kamar] => 2
+    [type_kamar] => Standard
+    [no_kamar] => 102
+    [harga] => 250000
+    [status] => kosong
+    [gambar] => kamar2.jpg
+    [fasilitas] => AC, TV, WiFi, Kamar Mandi Dalam
+    [created_at] => 2025-07-24 13:46:19
+)
+
+[09-Aug-2025 20:53:20 UTC] Form submitted. POST data: Array
+(
+    [nama] => hbbhhbbh
+    [no_hp] => 99909009
+    [email] => anjayalokbro112@gmail.com
+    [alamat] => ghbhhhbhb
+    [check_in] => 2025-08-09
+    [check_out] => 2025-08-18
+    [jenis_kelamin] => Laki-laki
+)
+
+[09-Aug-2025 20:53:20 UTC] Customer insert query: INSERT INTO customer (nama, jenis_kelamin, no_hp, alamat, email, tgl_checkin, tgl_checkout) VALUES ('hbbhhbbh', 'Laki-laki', '99909009', 'ghbhhhbhb', 'anjayalokbro112@gmail.com', '2025-08-09', '2025-08-18')
+[09-Aug-2025 20:53:20 UTC] Customer inserted with ID: 18
+[09-Aug-2025 20:53:20 UTC] Transaction insert query: INSERT INTO transaksi (id_customer, id_kamar, id_kasir, bayar, tgl_bayar, status_transaksi) VALUES ('18', '2', '1', 0, '2025-08-09', 'checkin')
+[09-Aug-2025 20:53:20 UTC] Transaction inserted with ID: 18
+[09-Aug-2025 20:53:20 UTC] Room update query: UPDATE kamar SET status = 'terisi' WHERE id_kamar = '2'
+[09-Aug-2025 20:53:20 UTC] Transaction committed successfully
+[09-Aug-2025 20:53:20 UTC] Redirecting to: konfirmasi_pesanan.php?id_transaksi=18
+[09-Aug-2025 20:53:20 UTC] Halaman Konfirmasi - Data Sesi: Array
+(
+    [user_id] => 1
+    [username] => kasir1
+    [nama] => Ahmad Kasir
+    [role] => kasir
+    [logged_in] => 1
+)
+
+[09-Aug-2025 20:53:20 UTC] Halaman Konfirmasi - Data GET: Array
+(
+    [id_transaksi] => 18
+)
+
+[09-Aug-2025 20:53:20 UTC] Halaman Konfirmasi - Menggunakan ID transaksi yang diberikan: 18
+[09-Aug-2025 20:53:20 UTC] Halaman Konfirmasi - Kueri transaksi: SELECT t.*, c.nama, c.no_hp, c.alamat, c.tgl_checkin, c.tgl_checkout, 
+          k.no_kamar, k.type_kamar, k.harga, k.gambar, k.fasilitas, c.email FROM transaksi t
+          JOIN customer c ON t.id_customer = c.id_customer
+          JOIN kamar k ON t.id_kamar = k.id_kamar
+          WHERE t.id_transaksi = 18
+[09-Aug-2025 20:53:20 UTC] Halaman Konfirmasi - Data transaksi: Array
+(
+    [id_transaksi] => 18
+    [id_customer] => 18
+    [id_kamar] => 2
+    [id_kasir] => 1
+    [bayar] => 0
+    [tgl_bayar] => 2025-08-09
+    [struk] => 
+    [status_transaksi] => checkin
+    [created_at] => 2025-08-10 03:53:20
+    [nama] => hbbhhbbh
+    [no_hp] => 99909009
+    [alamat] => ghbhhhbhb
+    [tgl_checkin] => 2025-08-09
+    [tgl_checkout] => 2025-08-18
+    [no_kamar] => 102
+    [type_kamar] => Standard
+    [harga] => 250000
+    [gambar] => kamar2.jpg
+    [fasilitas] => AC, TV, WiFi, Kamar Mandi Dalam
+    [email] => anjayalokbro112@gmail.com
+)
+
+[10-Aug-2025 04:28:04 UTC] Session data: Array
+(
+    [user_id] => 1
+    [username] => kasir1
+    [nama] => Ahmad Kasir
+    [role] => kasir
+    [logged_in] => 1
+)
+
+[10-Aug-2025 04:28:04 UTC] Room ID: 2
+[10-Aug-2025 04:28:04 UTC] Room data: Array
+(
+    [id_kamar] => 2
+    [type_kamar] => Standard
+    [no_kamar] => 102
+    [harga] => 250000
+    [status] => kosong
+    [gambar] => kamar2.jpg
+    [fasilitas] => AC, TV, WiFi, Kamar Mandi Dalam
+    [created_at] => 2025-07-24 13:46:19
+)
+
+[10-Aug-2025 04:30:48 UTC] Session data: Array
+(
+    [user_id] => 1
+    [username] => kasir1
+    [nama] => Ahmad Kasir
+    [role] => kasir
+    [logged_in] => 1
+)
+
+[10-Aug-2025 04:30:48 UTC] Room ID: 2
+[10-Aug-2025 04:30:48 UTC] Room data: Array
+(
+    [id_kamar] => 2
+    [type_kamar] => Standard
+    [no_kamar] => 102
+    [harga] => 250000
+    [status] => kosong
+    [gambar] => kamar2.jpg
+    [fasilitas] => AC, TV, WiFi, Kamar Mandi Dalam
+    [created_at] => 2025-07-24 13:46:19
+)
+
+[10-Aug-2025 04:30:48 UTC] Form submitted. POST data: Array
+(
+    [nama] => gyefhbhb
+    [no_hp] => 0990
+    [email] => ndojb06@gmail.com
+    [alamat] => n vn jnrf
+    [check_in] => 2025-08-10
+    [check_out] => 2025-08-11
+    [jenis_kelamin] => Laki-laki
+)
+
+[10-Aug-2025 04:30:48 UTC] Customer insert query: INSERT INTO customer (nama, jenis_kelamin, no_hp, alamat, email, tgl_checkin, tgl_checkout) VALUES ('gyefhbhb', 'Laki-laki', '0990', 'n vn jnrf', 'ndojb06@gmail.com', '2025-08-10', '2025-08-11')
+[10-Aug-2025 04:30:48 UTC] Customer inserted with ID: 19
+[10-Aug-2025 04:30:48 UTC] Transaction insert query: INSERT INTO transaksi (id_customer, id_kamar, id_kasir, bayar, tgl_bayar, status_transaksi) VALUES ('19', '2', '1', 0, '2025-08-10', 'checkin')
+[10-Aug-2025 04:30:48 UTC] Transaction inserted with ID: 19
+[10-Aug-2025 04:30:48 UTC] Room update query: UPDATE kamar SET status = 'terisi' WHERE id_kamar = '2'
+[10-Aug-2025 04:30:48 UTC] Transaction committed successfully
+[10-Aug-2025 04:30:48 UTC] Redirecting to: konfirmasi_pesanan.php?id_transaksi=19
+[10-Aug-2025 04:30:48 UTC] Halaman Konfirmasi - Data Sesi: Array
+(
+    [user_id] => 1
+    [username] => kasir1
+    [nama] => Ahmad Kasir
+    [role] => kasir
+    [logged_in] => 1
+)
+
+[10-Aug-2025 04:30:48 UTC] Halaman Konfirmasi - Data GET: Array
+(
+    [id_transaksi] => 19
+)
+
+[10-Aug-2025 04:30:48 UTC] Halaman Konfirmasi - Menggunakan ID transaksi yang diberikan: 19
+[10-Aug-2025 04:30:48 UTC] Halaman Konfirmasi - Kueri transaksi: SELECT t.*, c.nama, c.no_hp, c.alamat, c.tgl_checkin, c.tgl_checkout, 
+          k.no_kamar, k.type_kamar, k.harga, k.gambar, k.fasilitas, c.email FROM transaksi t
+          JOIN customer c ON t.id_customer = c.id_customer
+          JOIN kamar k ON t.id_kamar = k.id_kamar
+          WHERE t.id_transaksi = 19
+[10-Aug-2025 04:30:48 UTC] Halaman Konfirmasi - Data transaksi: Array
+(
+    [id_transaksi] => 19
+    [id_customer] => 19
+    [id_kamar] => 2
+    [id_kasir] => 1
+    [bayar] => 0
+    [tgl_bayar] => 2025-08-10
+    [struk] => 
+    [status_transaksi] => checkin
+    [created_at] => 2025-08-10 11:30:48
+    [nama] => gyefhbhb
+    [no_hp] => 0990
+    [alamat] => n vn jnrf
+    [tgl_checkin] => 2025-08-10
+    [tgl_checkout] => 2025-08-11
+    [no_kamar] => 102
+    [type_kamar] => Standard
+    [harga] => 250000
+    [gambar] => kamar2.jpg
+    [fasilitas] => AC, TV, WiFi, Kamar Mandi Dalam
+    [email] => ndojb06@gmail.com
+)
+

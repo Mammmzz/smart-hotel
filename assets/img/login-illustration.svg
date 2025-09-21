@@ -1,0 +1,44 @@
+<svg width="300" height="200" viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background elements -->
+  <circle cx="80" cy="50" r="25" fill="#E3F2FD" opacity="0.5"/>
+  <circle cx="220" cy="40" r="20" fill="#C8E6C9" opacity="0.5"/>
+  
+  <!-- Computer/Monitor -->
+    <rect x="90" y="80" width="120" height="75" rx="8" fill="#8b0000" stroke="#6b0000" stroke-width="2"/>
+  <rect x="95" y="85" width="110" height="60" rx="4" fill="#FFFFFF"/>
+    <rect x="100" y="90" width="20" height="15" fill="#8b0000"/>
+  <rect x="125" y="90" width="75" height="3" fill="#E0E0E0"/>
+  <rect x="125" y="97" width="60" height="3" fill="#E0E0E0"/>
+  <rect x="125" y="104" width="45" height="3" fill="#E0E0E0"/>
+  
+  <!-- Monitor stand -->
+  <rect x="140" y="155" width="20" height="20" fill="#616161"/>
+  <rect x="130" y="175" width="40" height="5" fill="#424242"/>
+  
+  <!-- Person -->
+  <!-- Head -->
+  <circle cx="180" cy="100" r="15" fill="#FFAB91"/>
+  
+  <!-- Body -->
+    <rect x="170" y="115" width="20" height="30" rx="10" fill="#8b0000"/>
+  
+  <!-- Arms -->
+  <rect x="160" y="120" width="8" height="20" rx="4" fill="#FFAB91"/>
+  <rect x="192" y="120" width="8" height="20" rx="4" fill="#FFAB91"/>
+  
+  <!-- Legs -->
+  <rect x="172" y="145" width="6" height="25" rx="3" fill="#424242"/>
+  <rect x="182" y="145" width="6" height="25" rx="3" fill="#424242"/>
+  
+  <!-- Decorative elements -->
+    <rect x="40" y="120" width="30" height="20" rx="4" fill="#8b0000"/>
+    <circle cx="240" cy="120" r="8" fill="#8b0000"/>
+    <polygon points="260,70 270,70 265,80" fill="#8b0000"/>
+  
+  <!-- WiFi/Signal lines -->
+    <path d="M50 80 Q60 75 70 80" stroke="#8b0000" stroke-width="2" fill="none"/>
+    <path d="M48 85 Q60 78 72 85" stroke="#8b0000" stroke-width="2" fill="none"/>
+  
+    <path d="M230 150 Q240 145 250 150" stroke="#8b0000" stroke-width="2" fill="none"/>
+    <path d="M228 155 Q240 148 252 155" stroke="#8b0000" stroke-width="2" fill="none"/>
+</svg>
